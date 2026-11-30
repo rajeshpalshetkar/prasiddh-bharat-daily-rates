@@ -3,8 +3,8 @@
   "site": "Prasiddh Bharat",
   "language": "mr-IN",
   "timezone": "Asia/Kolkata",
-  "lastUpdated": "2026-11-29T07:51:25.073Z",
-  "generatedAt": "2026-11-29T07:51:25.073Z",
+  "lastUpdated": "2026-11-30T08:53:36.307Z",
+  "generatedAt": "2026-11-30T08:53:36.307Z",
   "sections": {
     "goldSilver": {
       "status": "unavailable",
@@ -93,6 +93,16 @@
     }
   },
   "history": [
+    {
+      "generatedAt": "2026-11-30T08:53:36.307Z",
+      "statuses": {
+        "goldSilver": "unavailable",
+        "fuel": "unavailable",
+        "currency": "published",
+        "stockMarket": "unavailable",
+        "agriculture": "unavailable"
+      }
+    },
     {
       "generatedAt": "2026-11-29T07:51:25.073Z",
       "statuses": {
