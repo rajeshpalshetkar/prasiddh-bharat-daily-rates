@@ -3,8 +3,8 @@
   "site": "Prasiddh Bharat",
   "language": "mr-IN",
   "timezone": "Asia/Kolkata",
-  "lastUpdated": "2026-12-10T14:47:20.645Z",
-  "generatedAt": "2026-12-10T14:47:20.645Z",
+  "lastUpdated": "2026-12-11T15:38:00.420Z",
+  "generatedAt": "2026-12-11T15:38:00.420Z",
   "sections": {
     "goldSilver": {
       "status": "unavailable",
@@ -23,54 +23,54 @@
     "currency": {
       "status": "published",
       "source": "Frankfurter API (ECB reference data)",
-      "observedAt": "2026-12-09",
+      "observedAt": "2026-12-11",
       "base": "INR",
       "items": [
         {
           "name": "AUD",
-          "value": 0.016402,
+          "value": 0.016561,
           "unit": "1 INR = AUD",
           "direction": "foreign-per-INR"
         },
         {
           "name": "CAD",
-          "value": 0.015392,
+          "value": 0.015524,
           "unit": "1 INR = CAD",
           "direction": "foreign-per-INR"
         },
         {
           "name": "CHF",
-          "value": 0.0092438,
+          "value": 0.009297,
           "unit": "1 INR = CHF",
           "direction": "foreign-per-INR"
         },
         {
           "name": "EUR",
-          "value": 0.0099364,
+          "value": 0.01,
           "unit": "1 INR = EUR",
           "direction": "foreign-per-INR"
         },
         {
           "name": "GBP",
-          "value": 0.008286,
+          "value": 0.0083505,
           "unit": "1 INR = GBP",
           "direction": "foreign-per-INR"
         },
         {
           "name": "JPY",
-          "value": 1.7426,
+          "value": 1.7442,
           "unit": "1 INR = JPY",
           "direction": "foreign-per-INR"
         },
         {
           "name": "SGD",
-          "value": 0.013975,
+          "value": 0.014024,
           "unit": "1 INR = SGD",
           "direction": "foreign-per-INR"
         },
         {
           "name": "USD",
-          "value": 0.010811,
+          "value": 0.01082,
           "unit": "1 INR = USD",
           "direction": "foreign-per-INR"
         }
@@ -93,6 +93,16 @@
     }
   },
   "history": [
+    {
+      "generatedAt": "2026-12-11T15:38:00.420Z",
+      "statuses": {
+        "goldSilver": "unavailable",
+        "fuel": "unavailable",
+        "currency": "published",
+        "stockMarket": "unavailable",
+        "agriculture": "unavailable"
+      }
+    },
     {
       "generatedAt": "2026-12-10T14:47:20.645Z",
       "statuses": {
